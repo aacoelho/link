@@ -104,6 +104,7 @@ export default class LinkTool {
       progress: null,
       button: null,
       input: null,
+      editControls: null,
       inputHolder: null,
       openInNewTabHolder: null,
       openInNewTabLabel: null,
@@ -143,7 +144,11 @@ export default class LinkTool {
     this.nodes.wrapper = this.make('div', this.CSS.baseClass);
     this.nodes.container = this.make('div', this.CSS.container);
 
+    this.nodes.editControls = this.make('div', this.CSS.editControls);
     this.nodes.inputHolder = this.makeInputHolder();
+    this.nodes.openInNewTabHolder = this.makeOpenInNewTabHolder();
+    this.nodes.editControls.appendChild(this.nodes.inputHolder);
+    this.nodes.editControls.appendChild(this.nodes.openInNewTabHolder);
     this.nodes.linkContent = this.prepareLinkPreview();
 
     /**
@@ -263,6 +268,7 @@ export default class LinkTool {
       containerView: 'link-tool--view',
       containerError: 'link-tool--error',
       inputEl: 'link-tool__input',
+      editControls: 'link-tool__editControls',
       inputHolder: 'link-tool__input-holder',
       inputError: 'link-tool__input-holder--error',
       linkContent: 'link-tool__content',
@@ -296,25 +302,10 @@ export default class LinkTool {
     });
     this.nodes.button = this.make('button', this.CSS.button);
     this.nodes.button.innerHTML = this.api.i18n.t('Add weblink');
-    this.nodes.openInNewTabHolder = this.make('div', this.CSS.openInNewTabHolder);
-    this.nodes.openInNewTabLabel = this.make('label', this.CSS.openInNewTabLabel);
-    this.nodes.openInNewTabInput = this.make('input', this.CSS.openInNewTabInput, {
-      type: 'checkbox',
-      checked: this.data.openInNewTab,
-      disabled: this.readOnly,
-    });
-    this.nodes.openInNewTabLabel.appendChild(this.nodes.openInNewTabInput);
-    this.nodes.openInNewTabLabel.appendChild(document.createTextNode(this.api.i18n.t('Open link in a new tab')));
-    this.nodes.openInNewTabHolder.appendChild(this.nodes.openInNewTabLabel);
 
     this.nodes.input.dataset.placeholder = this.api.i18n.t('Paste or type URL and press enter to add it');
 
     if (!this.readOnly) {
-      this.nodes.openInNewTabInput.addEventListener('change', () => {
-        this.data = {
-          openInNewTab: this.nodes.openInNewTabInput.checked,
-        };
-      });
       this.nodes.button.addEventListener('click', (event) => {
         this.startFetching(event);
       });
@@ -344,10 +335,36 @@ export default class LinkTool {
 
     inputHolder.appendChild(this.nodes.progress);
     inputHolder.appendChild(this.nodes.input);
-    inputHolder.appendChild(this.nodes.openInNewTabHolder);
     inputHolder.appendChild(this.nodes.button);
 
     return inputHolder;
+  }
+
+  /**
+   * Prepare open-in-new-tab holder
+   *
+   * @returns {HTMLElement}
+   */
+  makeOpenInNewTabHolder() {
+    this.nodes.openInNewTabHolder = this.make('div', this.CSS.openInNewTabHolder);
+    this.nodes.openInNewTabLabel = this.make('label', this.CSS.openInNewTabLabel);
+    this.nodes.openInNewTabInput = this.make('input', this.CSS.openInNewTabInput, {
+      type: 'checkbox',
+      checked: this.data.openInNewTab,
+      disabled: this.readOnly,
+    });
+    this.nodes.openInNewTabLabel.appendChild(this.nodes.openInNewTabInput);
+    this.nodes.openInNewTabLabel.appendChild(document.createTextNode(this.api.i18n.t('Open link in a new tab')));
+    this.nodes.openInNewTabHolder.appendChild(this.nodes.openInNewTabLabel);
+    if (!this.readOnly) {
+      this.nodes.openInNewTabInput.addEventListener('change', () => {
+        this.data = {
+          openInNewTab: this.nodes.openInNewTabInput.checked,
+        };
+      });
+    }
+
+    return this.nodes.openInNewTabHolder;
   }
 
   /**
@@ -480,7 +497,7 @@ export default class LinkTool {
    */
   showInputHolder() {
     this.nodes.state = LinkTool.STATE.EDIT;
-    this.nodes.container.appendChild(this.nodes.inputHolder);
+    this.nodes.container.appendChild(this.nodes.editControls);
     this.nodes.container.classList.remove(this.CSS.containerLoaded);
     this.nodes.container.classList.remove(this.CSS.containerView);
     this.nodes.container.classList.add(this.CSS.containerEdit);
@@ -496,7 +513,7 @@ export default class LinkTool {
    * Remove input holder
    */
   hideInputHolder() {
-    this.nodes.container.removeChild(this.nodes.inputHolder);
+    this.nodes.container.removeChild(this.nodes.editControls);
   }
 
   /**

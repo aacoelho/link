@@ -1,6 +1,6 @@
-(function(){"use strict";try{if(typeof document<"u"){var o=document.createElement("style");o.appendChild(document.createTextNode(`@import"https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap";.link-tool{position:relative;font-family:Roboto,sans-serif}.link-tool__input{padding-left:38px;padding-right:132px;background-image:url("data:image/svg+xml,%3Csvg width='512' height='512' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M96.356 236.658c16.535-17.067 39.341-26.17 63.288-26.17 23.946 0 46.752 9.103 63.857 26.17l6.842 6.258 12.543-12.516-6.841-6.258c-17.105-17.066-26.228-39.822-26.228-64.284 0-23.894 9.123-46.08 26.228-63.147l70.129-70.542C322.708 9.67 345.514 0 369.46 0c24.517 0 46.753 9.102 63.857 26.169l52.455 52.907C502.877 96.142 512 118.329 512 142.79c0 23.893-9.123 46.649-26.227 63.716l-70.13 69.973c-17.674 16.498-39.91 26.169-63.857 26.169-23.946 0-46.182-9.102-63.857-26.169l-5.702-6.827-13.113 12.516 6.271 6.827c16.535 16.497 26.227 39.822 26.227 63.715s-9.692 46.649-26.227 63.147l-68.989 69.973C188.722 502.33 166.486 512 142.54 512c-23.947 0-46.183-9.102-63.857-26.169l-52.455-52.338C9.123 415.858 0 393.671 0 369.21c0-23.893 9.123-46.08 26.227-63.147l70.13-69.404Zm232.054 0c12.543 12.515 35.35 12.515 48.463 0l68.989-69.974c6.842-6.826 10.263-14.79 10.263-23.893 0-9.102-3.421-17.635-10.263-23.893L392.837 65.99c-5.701-6.258-14.824-9.671-23.946-9.671-9.123 0-17.675 3.413-23.947 9.671l-70.129 69.973c-6.272 6.827-9.692 14.792-9.692 23.894 0 9.102 3.42 17.635 9.692 24.462l6.842 6.258 32.499-32.427c10.263-10.809 28.508-10.809 39.91 0 10.834 10.809 10.834 28.445 0 39.822L321.569 230.4l6.842 6.258ZM55.875 369.208c0 9.672 3.421 18.205 9.693 24.463l52.454 52.907c12.544 12.515 34.78 12.515 47.893 0l70.13-70.542c6.271-6.258 10.262-14.792 10.262-23.894 0-9.102-3.99-17.635-10.262-23.893l-6.272-6.827s-31.359 31.29-33.07 32.427c-10.832 10.809-28.507 10.809-39.34 0-11.403-10.809-11.403-28.445 0-39.822.57-1.707 32.499-32.427 32.499-32.427l-6.842-6.258c-5.702-6.826-14.824-10.24-23.946-10.24-9.123 0-17.675 3.982-23.947 10.24l-70.13 69.405c-5.7 7.395-9.122 15.36-9.122 24.462Z' fill='%235C6B7A' fill-rule='nonzero'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:10px 11px;background-size:16px 16px;white-space:normal;font-family:Roboto,sans-serif;font-size:14px;color:#2d3640;line-height:1.3;min-height:40px;border:1px solid #d3dce6;transition:all .2s ease-out;box-shadow:none}.link-tool__input:hover,.link-tool__input:focus-within{border-color:#0080ff}.link-tool__input-holder{position:relative;z-index:0}.link-tool__input-holder--error .link-tool__input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M96.356 236.658c16.535-17.067 39.341-26.17 63.288-26.17 23.946 0 46.752 9.103 63.857 26.17l6.842 6.258 12.543-12.516-6.841-6.258c-17.105-17.066-26.228-39.822-26.228-64.284 0-23.894 9.123-46.08 26.228-63.147l70.129-70.542C322.708 9.67 345.514 0 369.46 0c24.517 0 46.753 9.102 63.857 26.169l52.455 52.907C502.877 96.142 512 118.329 512 142.79c0 23.893-9.123 46.649-26.227 63.716l-70.13 69.973c-17.674 16.498-39.91 26.169-63.857 26.169-23.946 0-46.182-9.102-63.857-26.169l-5.702-6.827-13.113 12.516 6.271 6.827c16.535 16.497 26.227 39.822 26.227 63.715s-9.692 46.649-26.227 63.147l-68.989 69.973C188.722 502.33 166.486 512 142.54 512c-23.947 0-46.183-9.102-63.857-26.169l-52.455-52.338C9.123 415.858 0 393.671 0 369.21c0-23.893 9.123-46.08 26.227-63.147l70.13-69.404Zm232.054 0c12.543 12.515 35.35 12.515 48.463 0l68.989-69.974c6.842-6.826 10.263-14.79 10.263-23.893 0-9.102-3.421-17.635-10.263-23.893L392.837 65.99c-5.701-6.258-14.824-9.671-23.946-9.671-9.123 0-17.675 3.413-23.947 9.671l-70.129 69.973c-6.272 6.827-9.692 14.792-9.692 23.894 0 9.102 3.42 17.635 9.692 24.462l6.842 6.258 32.499-32.427c10.263-10.809 28.508-10.809 39.91 0 10.834 10.809 10.834 28.445 0 39.822L321.569 230.4l6.842 6.258ZM55.875 369.208c0 9.672 3.421 18.205 9.693 24.463l52.454 52.907c12.544 12.515 34.78 12.515 47.893 0l70.13-70.542c6.271-6.258 10.262-14.792 10.262-23.894 0-9.102-3.99-17.635-10.262-23.893l-6.272-6.827s-31.359 31.29-33.07 32.427c-10.832 10.809-28.507 10.809-39.34 0-11.403-10.809-11.403-28.445 0-39.822.57-1.707 32.499-32.427 32.499-32.427l-6.842-6.258c-5.702-6.826-14.824-10.24-23.946-10.24-9.123 0-17.675 3.982-23.947 10.24l-70.13 69.405c-5.7 7.395-9.122 15.36-9.122 24.462Z' fill='%23E09393' fill-rule='nonzero'/%3E%3C/svg%3E");background-color:#fff3f6;border-color:#f3e0e0;color:#a95a5a;box-shadow:inset 0 1px 3px #923e3e0d}.link-tool__input[contentEditable=true][data-placeholder]:before{position:absolute!important;content:attr(data-placeholder);color:#5c6b7a;font-weight:400;font-size:14px;line-height:1.3;opacity:0}.link-tool__input[contentEditable=true][data-placeholder]:empty:before{opacity:1}.link-tool__input[contentEditable=true][data-placeholder]:empty:focus:before{opacity:0}.link-tool__button{-webkit-appearance:none;-moz-appearance:none;position:absolute;top:4px;right:4px;height:32px;padding:8px 10px 8px 8px;background-color:#0080ff;border:1px solid #0073e6;color:#fff;font-size:14px;line-height:1.3;border-radius:3px;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;font-family:Roboto,sans-serif;transition:background-color .2s ease-out,border-color .2s ease-out,color .2s ease-out}.link-tool__button:hover{background-color:#0073e6;border:1px solid #0066cd}.link-tool__button:before{content:"";display:block;width:16px;height:16px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 640'%3E%3Cpath fill='%23FFF' fill-rule='evenodd' d='M356 64v219.999L576 284v72H356v220h-72V356H64v-72h220V64h72Z'/%3E%3C/svg%3E");background-size:16px 16px;background-repeat:no-repeat;background-position:center;margin-right:6px}.link-tool__open-in-new-tab-holder{width:100%;margin-top:10px;margin-bottom:8px}.link-tool__open-in-new-tab-label{display:inline-flex;align-items:center;gap:8px;font-size:14px;line-height:1.3;color:#2d3640;cursor:pointer}.link-tool__open-in-new-tab-input{-webkit-appearance:none;-moz-appearance:none;appearance:none;width:16px;height:16px;margin:0;border:1px solid #d3dce6;border-radius:3px;background-color:#fff;display:inline-grid;place-content:center;transition:border-color .2s ease-out,background-color .2s ease-out,box-shadow .2s ease-out;cursor:pointer}.link-tool__open-in-new-tab-input:before{content:"";width:10px;height:10px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' fill='%23ffffff' viewBox='0 0 256 256'%3E%3Cpath d='M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z'%3E%3C/path%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:contain;opacity:0}.link-tool__open-in-new-tab-input:hover{border-color:#0080ff}.link-tool__open-in-new-tab-input:checked{border-color:#0080ff;background-color:#0080ff}.link-tool__open-in-new-tab-input:checked:before{opacity:1}.link-tool__progress{position:absolute;box-shadow:inset 0 1px 3px #66556b0a;height:100%;width:100%;background-color:#e5f2ff;z-index:-1;transform:scaleX(0);transform-origin:left top}.link-tool__progress--loading{transition:transform .5s ease-in;transform:scaleX(.85)}.link-tool__progress--loaded{transform:scaleX(1)}.link-tool__content{color:initial!important;text-decoration:none!important;border:1px solid #d3dce6;border-radius:6px;padding:24px 24px 24px 32px;margin:0 0 1em;width:100%;background:#ffffff;display:flex;justify-content:space-between}.link-tool__content:after{content:"";clear:both;display:table}.link-tool__content--rendered{will-change:filter;animation:link-in .45s 1 cubic-bezier(.215,.61,.355,1)}.link-tool__details{margin-right:48px}.link-tool__title{font-size:16px;font-weight:500;line-height:1.3;color:#2d3640;margin-bottom:12px}.link-tool__description{font-size:14px;line-height:1.5;color:#2d3640;margin-bottom:24px}.link-tool__anchor{font-size:14px;line-height:1.1;color:#5c6b7a;margin:0}.link-tool__image{background-color:#ebf0f5;background-position:center center;background-repeat:no-repeat;background-size:cover;margin-left:auto;width:100%;height:64px;max-width:64px;border-radius:4px}.link-tool--loading .link-tool__button,.link-tool--loaded .link-tool__button,#editorjs .ce-toolbar .ce-settings .ce-popover-item.ce-popover-item--active[data-item-name=edit-url]{display:none}@keyframes link-in{0%{filter:blur(5px)}to{filter:none}}.codex-editor--narrow .link-tool__image{display:none}`)),document.head.appendChild(o)}}catch(e){console.error("vite-plugin-css-injected-by-js",e)}})();
-var L = typeof globalThis < "u" ? globalThis : typeof window < "u" ? window : typeof global < "u" ? global : typeof self < "u" ? self : {};
-function O(k) {
+(function(){"use strict";try{if(typeof document<"u"){var o=document.createElement("style");o.appendChild(document.createTextNode(`@import"https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap";.link-tool{position:relative;font-family:Roboto,sans-serif}.link-tool__input{padding-left:38px;padding-right:132px;background-image:url("data:image/svg+xml,%3Csvg width='512' height='512' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M96.356 236.658c16.535-17.067 39.341-26.17 63.288-26.17 23.946 0 46.752 9.103 63.857 26.17l6.842 6.258 12.543-12.516-6.841-6.258c-17.105-17.066-26.228-39.822-26.228-64.284 0-23.894 9.123-46.08 26.228-63.147l70.129-70.542C322.708 9.67 345.514 0 369.46 0c24.517 0 46.753 9.102 63.857 26.169l52.455 52.907C502.877 96.142 512 118.329 512 142.79c0 23.893-9.123 46.649-26.227 63.716l-70.13 69.973c-17.674 16.498-39.91 26.169-63.857 26.169-23.946 0-46.182-9.102-63.857-26.169l-5.702-6.827-13.113 12.516 6.271 6.827c16.535 16.497 26.227 39.822 26.227 63.715s-9.692 46.649-26.227 63.147l-68.989 69.973C188.722 502.33 166.486 512 142.54 512c-23.947 0-46.183-9.102-63.857-26.169l-52.455-52.338C9.123 415.858 0 393.671 0 369.21c0-23.893 9.123-46.08 26.227-63.147l70.13-69.404Zm232.054 0c12.543 12.515 35.35 12.515 48.463 0l68.989-69.974c6.842-6.826 10.263-14.79 10.263-23.893 0-9.102-3.421-17.635-10.263-23.893L392.837 65.99c-5.701-6.258-14.824-9.671-23.946-9.671-9.123 0-17.675 3.413-23.947 9.671l-70.129 69.973c-6.272 6.827-9.692 14.792-9.692 23.894 0 9.102 3.42 17.635 9.692 24.462l6.842 6.258 32.499-32.427c10.263-10.809 28.508-10.809 39.91 0 10.834 10.809 10.834 28.445 0 39.822L321.569 230.4l6.842 6.258ZM55.875 369.208c0 9.672 3.421 18.205 9.693 24.463l52.454 52.907c12.544 12.515 34.78 12.515 47.893 0l70.13-70.542c6.271-6.258 10.262-14.792 10.262-23.894 0-9.102-3.99-17.635-10.262-23.893l-6.272-6.827s-31.359 31.29-33.07 32.427c-10.832 10.809-28.507 10.809-39.34 0-11.403-10.809-11.403-28.445 0-39.822.57-1.707 32.499-32.427 32.499-32.427l-6.842-6.258c-5.702-6.826-14.824-10.24-23.946-10.24-9.123 0-17.675 3.982-23.947 10.24l-70.13 69.405c-5.7 7.395-9.122 15.36-9.122 24.462Z' fill='%235C6B7A' fill-rule='nonzero'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:10px 11px;background-size:16px 16px;white-space:normal;font-family:Roboto,sans-serif;font-size:14px;color:#2d3640;line-height:1.3;min-height:40px;border:1px solid #d3dce6;transition:all .2s ease-out;box-shadow:none}.link-tool__input:hover,.link-tool__input:focus-within{border-color:#0080ff}.link-tool__input-holder{position:relative;z-index:0}.link-tool__input-holder--error .link-tool__input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M96.356 236.658c16.535-17.067 39.341-26.17 63.288-26.17 23.946 0 46.752 9.103 63.857 26.17l6.842 6.258 12.543-12.516-6.841-6.258c-17.105-17.066-26.228-39.822-26.228-64.284 0-23.894 9.123-46.08 26.228-63.147l70.129-70.542C322.708 9.67 345.514 0 369.46 0c24.517 0 46.753 9.102 63.857 26.169l52.455 52.907C502.877 96.142 512 118.329 512 142.79c0 23.893-9.123 46.649-26.227 63.716l-70.13 69.973c-17.674 16.498-39.91 26.169-63.857 26.169-23.946 0-46.182-9.102-63.857-26.169l-5.702-6.827-13.113 12.516 6.271 6.827c16.535 16.497 26.227 39.822 26.227 63.715s-9.692 46.649-26.227 63.147l-68.989 69.973C188.722 502.33 166.486 512 142.54 512c-23.947 0-46.183-9.102-63.857-26.169l-52.455-52.338C9.123 415.858 0 393.671 0 369.21c0-23.893 9.123-46.08 26.227-63.147l70.13-69.404Zm232.054 0c12.543 12.515 35.35 12.515 48.463 0l68.989-69.974c6.842-6.826 10.263-14.79 10.263-23.893 0-9.102-3.421-17.635-10.263-23.893L392.837 65.99c-5.701-6.258-14.824-9.671-23.946-9.671-9.123 0-17.675 3.413-23.947 9.671l-70.129 69.973c-6.272 6.827-9.692 14.792-9.692 23.894 0 9.102 3.42 17.635 9.692 24.462l6.842 6.258 32.499-32.427c10.263-10.809 28.508-10.809 39.91 0 10.834 10.809 10.834 28.445 0 39.822L321.569 230.4l6.842 6.258ZM55.875 369.208c0 9.672 3.421 18.205 9.693 24.463l52.454 52.907c12.544 12.515 34.78 12.515 47.893 0l70.13-70.542c6.271-6.258 10.262-14.792 10.262-23.894 0-9.102-3.99-17.635-10.262-23.893l-6.272-6.827s-31.359 31.29-33.07 32.427c-10.832 10.809-28.507 10.809-39.34 0-11.403-10.809-11.403-28.445 0-39.822.57-1.707 32.499-32.427 32.499-32.427l-6.842-6.258c-5.702-6.826-14.824-10.24-23.946-10.24-9.123 0-17.675 3.982-23.947 10.24l-70.13 69.405c-5.7 7.395-9.122 15.36-9.122 24.462Z' fill='%23E09393' fill-rule='nonzero'/%3E%3C/svg%3E");background-color:#fff3f6;border-color:#f3e0e0;color:#a95a5a;box-shadow:inset 0 1px 3px #923e3e0d}.link-tool__input[contentEditable=true][data-placeholder]:before{position:absolute!important;content:attr(data-placeholder);color:#5c6b7a;font-weight:400;font-size:14px;line-height:1.3;opacity:0}.link-tool__input[contentEditable=true][data-placeholder]:empty:before{opacity:1}.link-tool__input[contentEditable=true][data-placeholder]:empty:focus:before{opacity:0}.link-tool__editControls{width:100%}.link-tool__button{-webkit-appearance:none;-moz-appearance:none;position:absolute;top:4px;right:4px;height:32px;padding:8px 10px 8px 8px;background-color:#0080ff;border:1px solid #0073e6;color:#fff;font-size:14px;line-height:1.3;border-radius:3px;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;font-family:Roboto,sans-serif;transition:background-color .2s ease-out,border-color .2s ease-out,color .2s ease-out}.link-tool__button:hover{background-color:#0073e6;border:1px solid #0066cd}.link-tool__button:before{content:"";display:block;width:16px;height:16px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 640'%3E%3Cpath fill='%23FFF' fill-rule='evenodd' d='M356 64v219.999L576 284v72H356v220h-72V356H64v-72h220V64h72Z'/%3E%3C/svg%3E");background-size:16px 16px;background-repeat:no-repeat;background-position:center;margin-right:6px}.link-tool__openInNewTabHolder{width:100%;margin-top:6px;margin-bottom:8px}.link-tool__openInNewTabLabel{display:inline-flex;align-items:center;gap:8px;font-size:14px;line-height:1.3;color:#2d3640;cursor:pointer}.link-tool__openInNewTabInput{-webkit-appearance:none;-moz-appearance:none;appearance:none;width:16px;height:16px;margin:0;border:1px solid #d3dce6;border-radius:3px;background-color:#fff;display:inline-grid;place-content:center;transition:border-color .2s ease-out,background-color .2s ease-out,box-shadow .2s ease-out;cursor:pointer}.link-tool__openInNewTabInput:before{content:"";width:10px;height:10px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' fill='%23ffffff' viewBox='0 0 256 256'%3E%3Cpath d='M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z'%3E%3C/path%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:contain;opacity:0}.link-tool__openInNewTabInput:hover{border-color:#0080ff}.link-tool__openInNewTabInput:checked{border-color:#0080ff;background-color:#0080ff}.link-tool__openInNewTabInput:checked:before{opacity:1}.link-tool__progress{position:absolute;box-shadow:inset 0 1px 3px #66556b0a;height:100%;width:100%;background-color:#e5f2ff;z-index:-1;transform:scaleX(0);transform-origin:left top}.link-tool__progress--loading{transition:transform .5s ease-in;transform:scaleX(.85)}.link-tool__progress--loaded{transform:scaleX(1)}.link-tool__content{color:initial!important;text-decoration:none!important;border:1px solid #d3dce6;border-radius:6px;padding:24px 24px 24px 32px;margin:0 0 1em;width:100%;background:#ffffff;display:flex;justify-content:space-between}.link-tool__content:after{content:"";clear:both;display:table}.link-tool__content--rendered{will-change:filter;animation:link-in .45s 1 cubic-bezier(.215,.61,.355,1)}.link-tool__details{margin-right:48px}.link-tool__title{font-size:16px;font-weight:500;line-height:1.3;color:#2d3640;margin-bottom:12px}.link-tool__description{font-size:14px;line-height:1.5;color:#2d3640;margin-bottom:24px}.link-tool__anchor{font-size:14px;line-height:1.1;color:#5c6b7a;margin:0}.link-tool__image{background-color:#ebf0f5;background-position:center center;background-repeat:no-repeat;background-size:cover;margin-left:auto;width:100%;height:64px;max-width:64px;border-radius:4px}.link-tool--loading .link-tool__button,.link-tool--loaded .link-tool__button,#editorjs .ce-toolbar .ce-settings .ce-popover-item.ce-popover-item--active[data-item-name=edit-url]{display:none}@keyframes link-in{0%{filter:blur(5px)}to{filter:none}}.codex-editor--narrow .link-tool__image{display:none}`)),document.head.appendChild(o)}}catch(e){console.error("vite-plugin-css-injected-by-js",e)}})();
+var I = typeof globalThis < "u" ? globalThis : typeof window < "u" ? window : typeof global < "u" ? global : typeof self < "u" ? self : {};
+function P(k) {
   return k && k.__esModule && Object.prototype.hasOwnProperty.call(k, "default") ? k.default : k;
 }
 (function(k) {
@@ -135,7 +135,7 @@ function O(k) {
     }
   });
 })(
-  typeof L < "u" ? L : typeof window < "u" ? window : typeof self < "u" ? self : L
+  typeof I < "u" ? I : typeof window < "u" ? window : typeof self < "u" ? self : I
 );
 (function(k) {
   var g = function() {
@@ -280,9 +280,9 @@ function O(k) {
     }
   }
 })(
-  typeof L < "u" ? L : typeof window < "u" ? window : typeof self < "u" ? self : L
+  typeof I < "u" ? I : typeof window < "u" ? window : typeof self < "u" ? self : I
 );
-var P = { exports: {} };
+var O = { exports: {} };
 (function(k, g) {
   (function(u, v) {
     k.exports = v();
@@ -419,22 +419,22 @@ var P = { exports: {} };
             if (m.length === 0)
               return l([]);
             var b = m.length;
-            function w(_, S) {
+            function w(_, E) {
               try {
-                if (S && (typeof S == "object" || typeof S == "function")) {
-                  var T = S.then;
+                if (E && (typeof E == "object" || typeof E == "function")) {
+                  var T = E.then;
                   if (typeof T == "function")
-                    return void T.call(S, function(I) {
-                      w(_, I);
+                    return void T.call(E, function(L) {
+                      w(_, L);
                     }, h);
                 }
-                m[_] = S, --b == 0 && l(m);
-              } catch (I) {
-                h(I);
+                m[_] = E, --b == 0 && l(m);
+              } catch (L) {
+                h(L);
               }
             }
-            for (var E = 0; E < m.length; E++)
-              w(E, m[E]);
+            for (var S = 0; S < m.length; S++)
+              w(S, m[S]);
           });
         }, n.resolve = function(r) {
           return r && typeof r == "object" && r.constructor === n ? r : new n(function(l) {
@@ -618,10 +618,10 @@ var P = { exports: {} };
               });
             } : function() {
               if (p.postMessage && !p.importScripts) {
-                var w = !0, E = p.onmessage;
+                var w = !0, S = p.onmessage;
                 return p.onmessage = function() {
                   w = !1;
-                }, p.postMessage("", "*"), p.onmessage = E, w;
+                }, p.postMessage("", "*"), p.onmessage = S, w;
               }
             }() ? (a = "setImmediate$" + Math.random() + "$", f = function(w) {
               w.source === p && typeof w.data == "string" && w.data.indexOf(a) === 0 && b(+w.data.slice(a.length));
@@ -632,18 +632,18 @@ var P = { exports: {} };
             }, n = function(w) {
               t.port2.postMessage(w);
             }) : l && "onreadystatechange" in l.createElement("script") ? (o = l.documentElement, n = function(w) {
-              var E = l.createElement("script");
-              E.onreadystatechange = function() {
-                b(w), E.onreadystatechange = null, o.removeChild(E), E = null;
-              }, o.appendChild(E);
+              var S = l.createElement("script");
+              S.onreadystatechange = function() {
+                b(w), S.onreadystatechange = null, o.removeChild(S), S = null;
+              }, o.appendChild(S);
             }) : n = function(w) {
               setTimeout(b, 0, w);
             }, h.setImmediate = function(w) {
               typeof w != "function" && (w = new Function("" + w));
-              for (var E = new Array(arguments.length - 1), _ = 0; _ < E.length; _++)
-                E[_] = arguments[_ + 1];
-              var S = { callback: w, args: E };
-              return y[e] = S, n(e), e++;
+              for (var S = new Array(arguments.length - 1), _ = 0; _ < S.length; _++)
+                S[_] = arguments[_ + 1];
+              var E = { callback: w, args: S };
+              return y[e] = E, n(e), e++;
             }, h.clearImmediate = m;
           }
           function m(w) {
@@ -653,29 +653,29 @@ var P = { exports: {} };
             if (r)
               setTimeout(b, 0, w);
             else {
-              var E = y[w];
-              if (E) {
+              var S = y[w];
+              if (S) {
                 r = !0;
                 try {
                   (function(_) {
-                    var S = _.callback, T = _.args;
+                    var E = _.callback, T = _.args;
                     switch (T.length) {
                       case 0:
-                        S();
+                        E();
                         break;
                       case 1:
-                        S(T[0]);
+                        E(T[0]);
                         break;
                       case 2:
-                        S(T[0], T[1]);
+                        E(T[0], T[1]);
                         break;
                       case 3:
-                        S(T[0], T[1], T[2]);
+                        E(T[0], T[1], T[2]);
                         break;
                       default:
-                        S.apply(d, T);
+                        E.apply(d, T);
                     }
-                  })(E);
+                  })(S);
                 } finally {
                   m(w), r = !1;
                 }
@@ -852,9 +852,9 @@ var P = { exports: {} };
       u.exports = i;
     }]);
   });
-})(P);
-var j = P.exports;
-const R = /* @__PURE__ */ O(j);
+})(O);
+var j = O.exports;
+const N = /* @__PURE__ */ P(j);
 class C {
   /**
    * Notify core that read-only mode supported
@@ -914,6 +914,7 @@ class C {
       progress: null,
       button: null,
       input: null,
+      editControls: null,
       inputHolder: null,
       openInNewTabHolder: null,
       openInNewTabLabel: null,
@@ -941,7 +942,7 @@ class C {
    * @returns {HTMLDivElement}
    */
   render() {
-    return this.nodes.wrapper = this.make("div", this.CSS.baseClass), this.nodes.container = this.make("div", this.CSS.container), this.nodes.inputHolder = this.makeInputHolder(), this.nodes.linkContent = this.prepareLinkPreview(), Object.keys(this.data.meta).length ? (this.nodes.container.appendChild(this.nodes.linkContent), this.showLinkPreview(this.data.meta)) : this.showInputHolder(), this.nodes.wrapper.appendChild(this.nodes.container), this.nodes.wrapper;
+    return this.nodes.wrapper = this.make("div", this.CSS.baseClass), this.nodes.container = this.make("div", this.CSS.container), this.nodes.editControls = this.make("div", this.CSS.editControls), this.nodes.inputHolder = this.makeInputHolder(), this.nodes.openInNewTabHolder = this.makeOpenInNewTabHolder(), this.nodes.editControls.appendChild(this.nodes.inputHolder), this.nodes.editControls.appendChild(this.nodes.openInNewTabHolder), this.nodes.linkContent = this.prepareLinkPreview(), Object.keys(this.data.meta).length ? (this.nodes.container.appendChild(this.nodes.linkContent), this.showLinkPreview(this.data.meta)) : this.showInputHolder(), this.nodes.wrapper.appendChild(this.nodes.container), this.nodes.wrapper;
   }
   /**
    * Create Block's settings block
@@ -1033,6 +1034,7 @@ class C {
       containerView: "link-tool--view",
       containerError: "link-tool--error",
       inputEl: "link-tool__input",
+      editControls: "link-tool__editControls",
       inputHolder: "link-tool__input-holder",
       inputError: "link-tool__input-holder--error",
       linkContent: "link-tool__content",
@@ -1043,9 +1045,9 @@ class C {
       linkDescription: "link-tool__description",
       linkText: "link-tool__anchor",
       button: "link-tool__button",
-      openInNewTabHolder: "link-tool__open-in-new-tab-holder",
-      openInNewTabLabel: "link-tool__open-in-new-tab-label",
-      openInNewTabInput: "link-tool__open-in-new-tab-input",
+      openInNewTabHolder: "link-tool__openInNewTabHolder",
+      openInNewTabLabel: "link-tool__openInNewTabLabel",
+      openInNewTabInput: "link-tool__openInNewTabInput",
       progress: "link-tool__progress",
       progressLoading: "link-tool__progress--loading",
       progressLoaded: "link-tool__progress--loaded"
@@ -1060,15 +1062,7 @@ class C {
     const g = this.make("div", this.CSS.inputHolder);
     return this.nodes.progress = this.make("label", this.CSS.progress), this.nodes.input = this.make("div", [this.CSS.input, this.CSS.inputEl], {
       contentEditable: !this.readOnly
-    }), this.nodes.button = this.make("button", this.CSS.button), this.nodes.button.innerHTML = this.api.i18n.t("Add weblink"), this.nodes.openInNewTabHolder = this.make("div", this.CSS.openInNewTabHolder), this.nodes.openInNewTabLabel = this.make("label", this.CSS.openInNewTabLabel), this.nodes.openInNewTabInput = this.make("input", this.CSS.openInNewTabInput, {
-      type: "checkbox",
-      checked: this.data.openInNewTab,
-      disabled: this.readOnly
-    }), this.nodes.openInNewTabLabel.appendChild(this.nodes.openInNewTabInput), this.nodes.openInNewTabLabel.appendChild(document.createTextNode(this.api.i18n.t("Open link in a new tab"))), this.nodes.openInNewTabHolder.appendChild(this.nodes.openInNewTabLabel), this.nodes.input.dataset.placeholder = this.api.i18n.t("Paste or type URL and press enter to add it"), this.readOnly || (this.nodes.openInNewTabInput.addEventListener("change", () => {
-      this.data = {
-        openInNewTab: this.nodes.openInNewTabInput.checked
-      };
-    }), this.nodes.button.addEventListener("click", (u) => {
+    }), this.nodes.button = this.make("button", this.CSS.button), this.nodes.button.innerHTML = this.api.i18n.t("Add weblink"), this.nodes.input.dataset.placeholder = this.api.i18n.t("Paste or type URL and press enter to add it"), this.readOnly || (this.nodes.button.addEventListener("click", (u) => {
       this.startFetching(u);
     }), this.nodes.input.addEventListener("paste", (u) => {
       this.startFetching(u);
@@ -1082,7 +1076,23 @@ class C {
           i && this.selectLinkUrl(u);
           break;
       }
-    })), g.appendChild(this.nodes.progress), g.appendChild(this.nodes.input), g.appendChild(this.nodes.openInNewTabHolder), g.appendChild(this.nodes.button), g;
+    })), g.appendChild(this.nodes.progress), g.appendChild(this.nodes.input), g.appendChild(this.nodes.button), g;
+  }
+  /**
+   * Prepare open-in-new-tab holder
+   *
+   * @returns {HTMLElement}
+   */
+  makeOpenInNewTabHolder() {
+    return this.nodes.openInNewTabHolder = this.make("div", this.CSS.openInNewTabHolder), this.nodes.openInNewTabLabel = this.make("label", this.CSS.openInNewTabLabel), this.nodes.openInNewTabInput = this.make("input", this.CSS.openInNewTabInput, {
+      type: "checkbox",
+      checked: this.data.openInNewTab,
+      disabled: this.readOnly
+    }), this.nodes.openInNewTabLabel.appendChild(this.nodes.openInNewTabInput), this.nodes.openInNewTabLabel.appendChild(document.createTextNode(this.api.i18n.t("Open link in a new tab"))), this.nodes.openInNewTabHolder.appendChild(this.nodes.openInNewTabLabel), this.readOnly || this.nodes.openInNewTabInput.addEventListener("change", () => {
+      this.data = {
+        openInNewTab: this.nodes.openInNewTabInput.checked
+      };
+    }), this.nodes.openInNewTabHolder;
   }
   /**
    * Activates link data fetching by url
@@ -1142,13 +1152,13 @@ class C {
    * Compose input holder
    */
   showInputHolder() {
-    this.nodes.state = C.STATE.EDIT, this.nodes.container.appendChild(this.nodes.inputHolder), this.nodes.container.classList.remove(this.CSS.containerLoaded), this.nodes.container.classList.remove(this.CSS.containerView), this.nodes.container.classList.add(this.CSS.containerEdit), this.nodes.progress.classList.remove(this.CSS.progressLoaded), this.nodes.input.textContent = this.data.link, this.nodes.openInNewTabInput.checked = this.data.openInNewTab, this.autofocusLinkInput();
+    this.nodes.state = C.STATE.EDIT, this.nodes.container.appendChild(this.nodes.editControls), this.nodes.container.classList.remove(this.CSS.containerLoaded), this.nodes.container.classList.remove(this.CSS.containerView), this.nodes.container.classList.add(this.CSS.containerEdit), this.nodes.progress.classList.remove(this.CSS.progressLoaded), this.nodes.input.textContent = this.data.link, this.nodes.openInNewTabInput.checked = this.data.openInNewTab, this.autofocusLinkInput();
   }
   /**
    * Remove input holder
    */
   hideInputHolder() {
-    this.nodes.container.removeChild(this.nodes.inputHolder);
+    this.nodes.container.removeChild(this.nodes.editControls);
   }
   /**
    * Autofocus Link Input
@@ -1187,7 +1197,7 @@ class C {
   async fetchLinkData(g) {
     this.showProgress(), this.data = { link: g };
     try {
-      const { body: u } = await R.get({
+      const { body: u } = await N.get({
         url: this.config.endpoint,
         headers: this.config.headers,
         data: {

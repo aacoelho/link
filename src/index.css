@@ -62,6 +62,10 @@
     }
   }
 
+  &__editControls {
+    width: 100%;
+  }
+
   &__button {
     -webkit-appearance: none;
     -moz-appearance: none;
@@ -106,7 +110,7 @@
 
   &__openInNewTabHolder {
     width: 100%;
-    margin-top: 10px;
+    margin-top: 6px;
     margin-bottom: 8px;
   }
 

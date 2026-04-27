@@ -104,13 +104,13 @@
     }
   }
 
-  &__open-in-new-tab-holder {
+  &__openInNewTabHolder {
     width: 100%;
     margin-top: 10px;
     margin-bottom: 8px;
   }
 
-  &__open-in-new-tab-label {
+  &__openInNewTabLabel {
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -120,7 +120,7 @@
     cursor: pointer;
   }
 
-  &__open-in-new-tab-input {
+  &__openInNewTabInput {
     -webkit-appearance: none;
     -moz-appearance: none;
     appearance: none;

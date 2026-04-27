@@ -63,16 +63,18 @@ Link Tool supports these configuration parameters:
 
 This Tool returns `data` with following format
 
-| Field | Type     | Description                                                                                                                                 |
-| ----- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| link  | `string` | Pasted link's url                                                                                                                           |
-| meta  | `object` | Fetched link's data. Any data got from the backend. Currently, the plugin's design supports the 'title', 'image', and 'description' fields. |
+| Field        | Type      | Description                                                                                                                                 |
+| ------------ | --------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| link         | `string`  | Pasted link's url                                                                                                                           |
+| meta         | `object`  | Fetched link's data. Any data got from the backend. Currently, the plugin's design supports the 'title', 'image', and 'description' fields. |
+| openInNewTab | `boolean` | Whether the link should open in a new browser tab. Defaults to `false`.                                                                    |
 
 ```json
 {
   "type": "linkTool",
   "data": {
     "link": "https://codex.so",
+    "openInNewTab": true,
     "meta": {
       "title": "CodeX Team",
       "site_name": "CodeX",

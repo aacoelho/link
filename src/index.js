@@ -3,6 +3,7 @@
  * @description Link Tool's input and output data format
  * @property {string} link — data url
  * @property {metaData} meta — fetched link data
+ * @property {boolean} openInNewTab - whether link opens in new tab
  */
 
 /**
@@ -103,7 +104,11 @@ export default class LinkTool {
       progress: null,
       button: null,
       input: null,
+      editControls: null,
       inputHolder: null,
+      openInNewTabHolder: null,
+      openInNewTabLabel: null,
+      openInNewTabInput: null,
       linkContent: null,
       linkDetails: null,
       linkImage: null,
@@ -116,6 +121,7 @@ export default class LinkTool {
     this._data = {
       link: '',
       meta: {},
+      openInNewTab: false,
     };
 
     this.data = data;
@@ -138,7 +144,11 @@ export default class LinkTool {
     this.nodes.wrapper = this.make('div', this.CSS.baseClass);
     this.nodes.container = this.make('div', this.CSS.container);
 
+    this.nodes.editControls = this.make('div', this.CSS.editControls);
     this.nodes.inputHolder = this.makeInputHolder();
+    this.nodes.openInNewTabHolder = this.makeOpenInNewTabHolder();
+    this.nodes.editControls.appendChild(this.nodes.inputHolder);
+    this.nodes.editControls.appendChild(this.nodes.openInNewTabHolder);
     this.nodes.linkContent = this.prepareLinkPreview();
 
     /**
@@ -227,6 +237,7 @@ export default class LinkTool {
     this._data = Object.assign({}, {
       link: data.link || this._data.link,
       meta: data.meta || this._data.meta,
+      openInNewTab: data.openInNewTab === undefined ? this._data.openInNewTab : !!data.openInNewTab,
     });
   }
 
@@ -257,6 +268,7 @@ export default class LinkTool {
       containerView: 'link-tool--view',
       containerError: 'link-tool--error',
       inputEl: 'link-tool__input',
+      editControls: 'link-tool__editControls',
       inputHolder: 'link-tool__input-holder',
       inputError: 'link-tool__input-holder--error',
       linkContent: 'link-tool__content',
@@ -267,6 +279,9 @@ export default class LinkTool {
       linkDescription: 'link-tool__description',
       linkText: 'link-tool__anchor',
       button: 'link-tool__button',
+      openInNewTabHolder: 'link-tool__openInNewTabHolder',
+      openInNewTabLabel: 'link-tool__openInNewTabLabel',
+      openInNewTabInput: 'link-tool__openInNewTabInput',
       progress: 'link-tool__progress',
       progressLoading: 'link-tool__progress--loading',
       progressLoaded: 'link-tool__progress--loaded',
@@ -326,6 +341,33 @@ export default class LinkTool {
   }
 
   /**
+   * Prepare open-in-new-tab holder
+   *
+   * @returns {HTMLElement}
+   */
+  makeOpenInNewTabHolder() {
+    this.nodes.openInNewTabHolder = this.make('div', this.CSS.openInNewTabHolder);
+    this.nodes.openInNewTabLabel = this.make('label', this.CSS.openInNewTabLabel);
+    this.nodes.openInNewTabInput = this.make('input', this.CSS.openInNewTabInput, {
+      type: 'checkbox',
+      checked: this.data.openInNewTab,
+      disabled: this.readOnly,
+    });
+    this.nodes.openInNewTabLabel.appendChild(this.nodes.openInNewTabInput);
+    this.nodes.openInNewTabLabel.appendChild(document.createTextNode(this.api.i18n.t('Open link in a new tab')));
+    this.nodes.openInNewTabHolder.appendChild(this.nodes.openInNewTabLabel);
+    if (!this.readOnly) {
+      this.nodes.openInNewTabInput.addEventListener('change', () => {
+        this.data = {
+          openInNewTab: this.nodes.openInNewTabInput.checked,
+        };
+      });
+    }
+
+    return this.nodes.openInNewTabHolder;
+  }
+
+  /**
    * Activates link data fetching by url
    *
    * @param {PasteEvent|KeyboardEvent} event - fetching could be fired by a pase or keydown events
@@ -379,8 +421,6 @@ export default class LinkTool {
    */
   prepareLinkPreview() {
     const holder = this.make('a', this.CSS.linkContent, {
-      target: '_blank',
-      rel: 'nofollow noindex noreferrer',
     });
 
     this.nodes.linkDetails = this.make('div', this.CSS.linkDetails);
@@ -417,6 +457,13 @@ export default class LinkTool {
 
     this.nodes.linkContent.classList.add(this.CSS.linkContentRendered);
     this.nodes.linkContent.setAttribute('href', this.data.link);
+    if (this.data.openInNewTab) {
+      this.nodes.linkContent.setAttribute('target', '_blank');
+      this.nodes.linkContent.setAttribute('rel', 'nofollow noindex noreferrer');
+    } else {
+      this.nodes.linkContent.removeAttribute('target');
+      this.nodes.linkContent.removeAttribute('rel');
+    }
 
     // Change to Edit state if button clicked
     this.nodes.linkContent.addEventListener('click', this.linkContentClickEventListener);
@@ -450,13 +497,14 @@ export default class LinkTool {
    */
   showInputHolder() {
     this.nodes.state = LinkTool.STATE.EDIT;
-    this.nodes.container.appendChild(this.nodes.inputHolder);
+    this.nodes.container.appendChild(this.nodes.editControls);
     this.nodes.container.classList.remove(this.CSS.containerLoaded);
     this.nodes.container.classList.remove(this.CSS.containerView);
     this.nodes.container.classList.add(this.CSS.containerEdit);
     this.nodes.progress.classList.remove(this.CSS.progressLoaded);
 
     this.nodes.input.textContent = this.data.link;
+    this.nodes.openInNewTabInput.checked = this.data.openInNewTab;
 
     this.autofocusLinkInput();
   }
@@ -465,7 +513,7 @@ export default class LinkTool {
    * Remove input holder
    */
   hideInputHolder() {
-    this.nodes.container.removeChild(this.nodes.inputHolder);
+    this.nodes.container.removeChild(this.nodes.editControls);
   }
 
   /**
